@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="t">
-  <title id="t">tokei ~/github --sort code — P6s-fx&#39;s GitHub profile, updated 6 Dec 2026</title>
+  <title id="t">tokei ~/github --sort code — P6s-fx&#39;s GitHub profile, updated 7 Dec 2026</title>
   <style>
     text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; font-size: 13px; fill: #dbe7f3; white-space: pre; }
     .ink { fill: #dbe7f3; } .soft { fill: #9fb0c2; } .mute { fill: #5f7184; }
@@ -97,20 +97,20 @@
     <rect x="486" y="219" width="2" height="3" rx="1.5" fill="#8b949e" class="wide" style="animation-delay:1.65s"/>
   </g>
   <text x="24" y="266" class="h">recently used</text>
-  <text x="876" y="266" class="cap" text-anchor="end">weighted by 29 public commits in the last 90 days</text>
-  <g clip-path="url(#clip-r)"><g class="wide" style="animation-delay:1.5s"><rect x="24" y="280" width="847.3" height="10" fill="#f1e05a"/><rect x="871.3" y="280" width="4.7" height="10" fill="#8b949e"/></g></g>
+  <text x="876" y="266" class="cap" text-anchor="end">weighted by 30 public commits in the last 90 days</text>
+  <g clip-path="url(#clip-r)"><g class="wide" style="animation-delay:1.5s"><rect x="24" y="280" width="845.4" height="10" fill="#f1e05a"/><rect x="869.4" y="280" width="6.6" height="10" fill="#8b949e"/></g></g>
   <g class="f" style="animation-delay:1.80s">
     <circle cx="29" cy="310" r="4.5" fill="#f1e05a"/>
     <text x="40" y="314" class="ink">JavaScript</text>
-    <text x="430" y="314" class="cap" text-anchor="end">99.4%</text>
+    <text x="430" y="314" class="cap" text-anchor="end">99.2%</text>
     <rect x="40" y="321" width="390" height="3" rx="1.5" fill="#131c27"/>
-    <rect x="40" y="321" width="387.8" height="3" rx="1.5" fill="#f1e05a" class="wide" style="animation-delay:2.00s"/>
+    <rect x="40" y="321" width="387" height="3" rx="1.5" fill="#f1e05a" class="wide" style="animation-delay:2.00s"/>
   </g>
   <g class="f" style="animation-delay:1.85s">
     <circle cx="475" cy="310" r="4.5" fill="#8b949e"/>
     <text x="486" y="314" class="ink">Lua</text>
-    <text x="876" y="314" class="cap" text-anchor="end">0.55%</text>
+    <text x="876" y="314" class="cap" text-anchor="end">0.77%</text>
     <rect x="486" y="321" width="390" height="3" rx="1.5" fill="#131c27"/>
-    <rect x="486" y="321" width="2.2" height="3" rx="1.5" fill="#8b949e" class="wide" style="animation-delay:2.05s"/>
+    <rect x="486" y="321" width="3" height="3" rx="1.5" fill="#8b949e" class="wide" style="animation-delay:2.05s"/>
   </g>
 </svg>
