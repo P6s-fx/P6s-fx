@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="900" height="456" viewBox="0 0 900 456" role="img" aria-labelledby="t">
-  <title id="t">tokei ~/github --sort code — P6s-fx&#39;s GitHub profile, updated 11 Dec 2026</title>
+  <title id="t">tokei ~/github --sort code — P6s-fx&#39;s GitHub profile, updated 12 Dec 2026</title>
   <style>
     text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; font-size: 13px; fill: #dbe7f3; white-space: pre; }
     .ink { fill: #dbe7f3; } .soft { fill: #9fb0c2; } .mute { fill: #5f7184; }
@@ -104,33 +104,33 @@
     <rect x="40" y="251" width="2" height="3" rx="1.5" fill="#8b949e" class="wide" style="animation-delay:1.70s"/>
   </g>
   <text x="24" y="298" class="h">recently used</text>
-  <text x="876" y="298" class="cap" text-anchor="end">weighted by 35 public commits in the last 90 days</text>
-  <g clip-path="url(#clip-r)"><g class="wide" style="animation-delay:1.5s"><rect x="24" y="312" width="589.1" height="10" fill="#f1e05a"/><rect x="613.1" y="312" width="135.7" height="10" fill="#dea584"/><rect x="748.8" y="312" width="124.3" height="10" fill="#3178c6"/><rect x="873.1" y="312" width="2.8" height="10" fill="#8b949e"/><rect x="875.9" y="312" width="0.1" height="10" fill="#3572A5"/></g></g>
+  <text x="876" y="298" class="cap" text-anchor="end">weighted by 34 public commits in the last 90 days</text>
+  <g clip-path="url(#clip-r)"><g class="wide" style="animation-delay:1.5s"><rect x="24" y="312" width="578.7" height="10" fill="#f1e05a"/><rect x="602.7" y="312" width="141.1" height="10" fill="#dea584"/><rect x="743.8" y="312" width="129.2" height="10" fill="#3178c6"/><rect x="873" y="312" width="2.9" height="10" fill="#8b949e"/><rect x="875.9" y="312" width="0.1" height="10" fill="#3572A5"/></g></g>
   <g class="f" style="animation-delay:1.80s">
     <circle cx="29" cy="342" r="4.5" fill="#f1e05a"/>
     <text x="40" y="346" class="ink">JavaScript</text>
-    <text x="430" y="346" class="cap" text-anchor="end">69.1%</text>
+    <text x="430" y="346" class="cap" text-anchor="end">67.9%</text>
     <rect x="40" y="353" width="390" height="3" rx="1.5" fill="#131c27"/>
-    <rect x="40" y="353" width="269.7" height="3" rx="1.5" fill="#f1e05a" class="wide" style="animation-delay:2.00s"/>
+    <rect x="40" y="353" width="264.9" height="3" rx="1.5" fill="#f1e05a" class="wide" style="animation-delay:2.00s"/>
   </g>
   <g class="f" style="animation-delay:1.85s">
     <circle cx="475" cy="342" r="4.5" fill="#dea584"/>
     <text x="486" y="346" class="ink">Rust</text>
-    <text x="876" y="346" class="cap" text-anchor="end">15.9%</text>
+    <text x="876" y="346" class="cap" text-anchor="end">16.6%</text>
     <rect x="486" y="353" width="390" height="3" rx="1.5" fill="#131c27"/>
-    <rect x="486" y="353" width="62.1" height="3" rx="1.5" fill="#dea584" class="wide" style="animation-delay:2.05s"/>
+    <rect x="486" y="353" width="64.6" height="3" rx="1.5" fill="#dea584" class="wide" style="animation-delay:2.05s"/>
   </g>
   <g class="f" style="animation-delay:1.90s">
     <circle cx="29" cy="374" r="4.5" fill="#3178c6"/>
     <text x="40" y="378" class="ink">TypeScript</text>
-    <text x="430" y="378" class="cap" text-anchor="end">14.6%</text>
+    <text x="430" y="378" class="cap" text-anchor="end">15.2%</text>
     <rect x="40" y="385" width="390" height="3" rx="1.5" fill="#131c27"/>
-    <rect x="40" y="385" width="56.9" height="3" rx="1.5" fill="#3178c6" class="wide" style="animation-delay:2.10s"/>
+    <rect x="40" y="385" width="59.1" height="3" rx="1.5" fill="#3178c6" class="wide" style="animation-delay:2.10s"/>
   </g>
   <g class="f" style="animation-delay:1.95s">
     <circle cx="475" cy="374" r="4.5" fill="#8b949e"/>
     <text x="486" y="378" class="ink">Lua</text>
-    <text x="876" y="378" class="cap" text-anchor="end">0.33%</text>
+    <text x="876" y="378" class="cap" text-anchor="end">0.34%</text>
     <rect x="486" y="385" width="390" height="3" rx="1.5" fill="#131c27"/>
     <rect x="486" y="385" width="2" height="3" rx="1.5" fill="#8b949e" class="wide" style="animation-delay:2.15s"/>
   </g>
