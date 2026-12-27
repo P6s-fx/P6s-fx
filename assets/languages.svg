@@ -104,33 +104,33 @@
     <rect x="40" y="251" width="2" height="3" rx="1.5" fill="#8b949e" class="wide" style="animation-delay:1.70s"/>
   </g>
   <text x="24" y="298" class="h">recently used</text>
-  <text x="876" y="298" class="cap" text-anchor="end">weighted by 44 public commits in the last 90 days</text>
-  <g clip-path="url(#clip-r)"><g class="wide" style="animation-delay:1.5s"><rect x="24" y="312" width="492.4" height="10" fill="#dea584"/><rect x="516.4" y="312" width="296.3" height="10" fill="#3178c6"/><rect x="812.7" y="312" width="61.1" height="10" fill="#f1e05a"/><rect x="873.9" y="312" width="2.1" height="10" fill="#8b949e"/></g></g>
+  <text x="876" y="298" class="cap" text-anchor="end">weighted by 42 public commits in the last 90 days</text>
+  <g clip-path="url(#clip-r)"><g class="wide" style="animation-delay:1.5s"><rect x="24" y="312" width="522.8" height="10" fill="#dea584"/><rect x="546.8" y="312" width="314.7" height="10" fill="#3178c6"/><rect x="861.5" y="312" width="12.2" height="10" fill="#f1e05a"/><rect x="873.7" y="312" width="2.3" height="10" fill="#8b949e"/></g></g>
   <g class="f" style="animation-delay:1.80s">
     <circle cx="29" cy="342" r="4.5" fill="#dea584"/>
     <text x="40" y="346" class="ink">Rust</text>
-    <text x="430" y="346" class="cap" text-anchor="end">57.8%</text>
+    <text x="430" y="346" class="cap" text-anchor="end">61.4%</text>
     <rect x="40" y="353" width="390" height="3" rx="1.5" fill="#131c27"/>
-    <rect x="40" y="353" width="225.4" height="3" rx="1.5" fill="#dea584" class="wide" style="animation-delay:2.00s"/>
+    <rect x="40" y="353" width="239.3" height="3" rx="1.5" fill="#dea584" class="wide" style="animation-delay:2.00s"/>
   </g>
   <g class="f" style="animation-delay:1.85s">
     <circle cx="475" cy="342" r="4.5" fill="#3178c6"/>
     <text x="486" y="346" class="ink">TypeScript</text>
-    <text x="876" y="346" class="cap" text-anchor="end">34.8%</text>
+    <text x="876" y="346" class="cap" text-anchor="end">36.9%</text>
     <rect x="486" y="353" width="390" height="3" rx="1.5" fill="#131c27"/>
-    <rect x="486" y="353" width="135.6" height="3" rx="1.5" fill="#3178c6" class="wide" style="animation-delay:2.05s"/>
+    <rect x="486" y="353" width="144" height="3" rx="1.5" fill="#3178c6" class="wide" style="animation-delay:2.05s"/>
   </g>
   <g class="f" style="animation-delay:1.90s">
     <circle cx="29" cy="374" r="4.5" fill="#f1e05a"/>
     <text x="40" y="378" class="ink">JavaScript</text>
-    <text x="430" y="378" class="cap" text-anchor="end">7.18%</text>
+    <text x="430" y="378" class="cap" text-anchor="end">1.43%</text>
     <rect x="40" y="385" width="390" height="3" rx="1.5" fill="#131c27"/>
-    <rect x="40" y="385" width="28" height="3" rx="1.5" fill="#f1e05a" class="wide" style="animation-delay:2.10s"/>
+    <rect x="40" y="385" width="5.6" height="3" rx="1.5" fill="#f1e05a" class="wide" style="animation-delay:2.10s"/>
   </g>
   <g class="f" style="animation-delay:1.95s">
     <circle cx="475" cy="374" r="4.5" fill="#8b949e"/>
     <text x="486" y="378" class="ink">Lua</text>
-    <text x="876" y="378" class="cap" text-anchor="end">0.25%</text>
+    <text x="876" y="378" class="cap" text-anchor="end">0.27%</text>
     <rect x="486" y="385" width="390" height="3" rx="1.5" fill="#131c27"/>
     <rect x="486" y="385" width="2" height="3" rx="1.5" fill="#8b949e" class="wide" style="animation-delay:2.15s"/>
   </g>
